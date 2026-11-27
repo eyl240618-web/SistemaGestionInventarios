@@ -28,5 +28,5 @@ Administrar diferentes tipos de productos, controlar sus existencias, registrar 
 ## Herramienta utilizada
 Java y Programiz Online Compiler.
 
-## Autora
+## Autor
 Nombre del estudiante: Eduardo Garcia Angeles 
